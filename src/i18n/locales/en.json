@@ -22,7 +22,8 @@
     "online": "Online",
     "offline": "Offline",
     "group": "Group",
-    "notAvailable": "Feature not yet available"
+    "notAvailable": "Feature not yet available",
+    "numberRange": "Enter a number from {min} to {max}."
   },
   "recipe": {
     "title": "Recipe",
