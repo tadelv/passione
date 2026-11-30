@@ -597,6 +597,7 @@ watch(() => workflow?.profile, (newProfile) => {
                 <label class="recipe-editor__label">{{ t('recipe.doseIn') }}</label>
                 <ValueInput
                   v-model="doseIn"
+                  :aria-label="t('recipe.doseIn')"
                   :min="LIMITS.weight.doseMin"
                   :max="LIMITS.weight.doseMax"
                   :step="0.1"
@@ -609,6 +610,7 @@ watch(() => workflow?.profile, (newProfile) => {
                 <label class="recipe-editor__label">{{ t('recipe.doseOut') }}</label>
                 <ValueInput
                   v-model="doseOut"
+                  :aria-label="t('recipe.doseOut')"
                   :min="LIMITS.weight.yieldMin"
                   :max="LIMITS.weight.yieldMax"
                   :step="0.1"
@@ -620,6 +622,7 @@ watch(() => workflow?.profile, (newProfile) => {
                 <label class="recipe-editor__label">{{ t('recipe.ratio') }}</label>
                 <ValueInput
                   v-model="ratioValue"
+                  :aria-label="t('recipe.ratio')"
                   :min="LIMITS.ratio.min"
                   :max="LIMITS.ratio.max"
                   :step="0.1"
